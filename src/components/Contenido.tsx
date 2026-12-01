@@ -26,5 +26,7 @@ const styles = StyleSheet.create({
     flexDirection: "column",
     gap: 31,
     marginLeft: 17,
+    marginTop: 23,
+    marginBottom: 36,
   },
 });
